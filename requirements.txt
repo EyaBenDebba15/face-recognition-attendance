@@ -1,0 +1,9 @@
+face_recognition
+opencv-python
+numpy
+Pillow
+pandas
+streamlit
+mysql-connector-python
+pyserial
+python-dotenv
